@@ -1,5 +1,5 @@
 <?xml version="1.0"?>
-<ruleset name="Inpsyde WPStash">
+<ruleset name="WP Users Table">
     <arg value="s"/>
     <file>./src</file>
     <file>./tests</file>
